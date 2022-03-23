@@ -26,12 +26,15 @@ Method names are verbs that should start with lowercase
 letter. If the name contains multiple words, start it with a lowercase 
 letter followed by an uppercase letter such as actionPerformed()
 
-example: class Employee
+example: 
+class Employee
 {
+
 // method
 void draw()
 {
 }
+
 }
 
 ### Indentation: 
