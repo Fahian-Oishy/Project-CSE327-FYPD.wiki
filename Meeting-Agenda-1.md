@@ -4,7 +4,10 @@ http://meet.google.com/ubg-vbkc-hkk
 
 Discussion about: Documentation tools.
  
-**User Interface **- Fahian Oishy
+**User Interface**- Fahian Oishy
+
 **Use Case Diagram**- Marion Moon
+
 **Coding Standard**- Amrin Ibne Hasnath
+
 **Documentation Tools**- Nahian Maliha
