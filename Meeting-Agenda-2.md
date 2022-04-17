@@ -1,6 +1,9 @@
-# Meet Link: meet.google.com/ame-btmn-zoz
-# Time - 9p.m. - 9.40 p.m.
-# Location - Slack
+# Meet Link: 
+meet.google.com/ame-btmn-zoz
+# Time - 
+9p.m. - 9.40 p.m.
+# Location - 
+Slack
 # Discussion About the rest of our project.
 
 Marion Moon and Fahian Oishy is going to complete Unit Testing Part and we almost done for our backend work.
