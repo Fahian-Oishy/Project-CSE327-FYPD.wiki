@@ -3,4 +3,5 @@
 
 # Discussion about:
 We have discussed about creating Trello, Slack, and GitHub account.
+
 We have discussed about SRS and divided sections of SRS between each group members.
