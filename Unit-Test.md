@@ -4,15 +4,10 @@
 - JUnit is a Java unit testing framework that's one of the best test methods for regression testing. An open-source framework, it is used to write and run repeatable automated tests. As with anything else, the JUnit testing framework has evolved over time. The more common IDEs, such as Eclipse and IntelliJ, will already have JUnit testing integration installed by default. If one is not using an IDE and perhaps relying solely on a build system such as Maven or Gradle, the installation of Junit 4/5 is handled via the pom.xml or build.gradle, respectively.
 
 # Unit testing Of our Project 
-1. Unit testing - Age(Test case 1)
-![278085066_386048396723290_8813434400594218767_n](https://user-images.githubusercontent.com/95229073/164061796-2215165c-6087-4e05-a5b1-f84ccf281648.png)
-![278085066_386048396723290_8813434400594218767_n (1)](https://user-images.githubusercontent.com/95229073/164061803-ca7f10b5-55ed-42be-8a4b-8e841b9ee5cf.png)
 
-2. Unit testing- Diabetes(Test case 2)
-![278275753_959355714752742_508192242551050119_n](https://user-images.githubusercontent.com/95229073/164062037-94eb62f1-2827-42ad-a491-210971655370.png)
-![278278484_1050573099197687_8857720621372144204_n](https://user-images.githubusercontent.com/95229073/164062050-d3121906-174b-42da-a16b-548724176f92.png)
-
-3. Unit testing- BMI(Test case 3)
-![277689441_402918757974705_9205647089440186145_n](https://user-images.githubusercontent.com/95229073/164062176-ffedf2bf-f4b1-4013-9a66-acc0524395b7.png)
-![277829741_1096416137585162_4547135156148700150_n](https://user-images.githubusercontent.com/95229073/164062191-d286b9c2-4f12-49ef-9d6e-a5e1115b0c4e.png)
- 
+![277689441_402918757974705_9205647089440186145_n](https://user-images.githubusercontent.com/95229073/164062628-1cb57a0e-ec0d-498c-b417-f8f1ae432af2.png)
+![277829741_1096416137585162_4547135156148700150_n](https://user-images.githubusercontent.com/95229073/164062639-70b13224-36f3-49b4-a7d9-9aa6602de3c1.png)
+![278085066_386048396723290_8813434400594218767_n (1)](https://user-images.githubusercontent.com/95229073/164062643-ab1c5c1c-4ef4-453f-9b14-e3c402406ced.png)
+![278085066_386048396723290_8813434400594218767_n](https://user-images.githubusercontent.com/95229073/164062647-732c3ffa-3c53-4e47-bb89-77701f694b2c.png)
+![278275753_959355714752742_508192242551050119_n](https://user-images.githubusercontent.com/95229073/164062649-7eddc7da-d32e-4195-a1c9-4787bcfb09c9.png)
+![278278484_1050573099197687_8857720621372144204_n](https://user-images.githubusercontent.com/95229073/164062653-47bc8e46-bd9a-4b21-b8bf-2fecb52bab1c.png)
