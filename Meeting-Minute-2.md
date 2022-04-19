@@ -20,12 +20,12 @@ Amrin Ibne Hasnath
 Discuss about UI design, Use case diagram and coding standards
 
 # Actions
-NAME	Description
+NAME  |	Description
 
-Marion Moon	Use Case Design
+Marion Moon---	Use Case Design
 
-Fahian Oishy	UI Design
+Fahian Oishy---	UI Design
 
-Nahian Maliha	Coding Standards
+Nahian Maliha---	Coding Standards
 
-Md.Amrin Ibna Hasnath	Coding Standards
+Md.Amrin Ibna Hasnath---	Coding Standards
